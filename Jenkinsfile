@@ -10,7 +10,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/username/my-app.git'
+                git 'https://github.com/temp27-alt/jacoco-demo'
             }
         }
 
